@@ -27,7 +27,7 @@ METRICS = ["transmit_ms", "verify_ms", "commit_ms", "server_ms", "total_ms", "th
 OK_STATUSES = ("committed", "already_committed")
 DEFAULT_TAILSCALE = "/Applications/Tailscale.app/Contents/MacOS/Tailscale"
 
-_IPV6 = r"(?:[0-9A-Fa-f]{1,4}:){2,7}[0-9A-Fa-f]{0,4}|(?:[0-9A-Fa-f]{1,4}:)+:(?:[0-9A-Fa-f]{1,4}:?)*|::[0-9A-Fa-f]{1,4}"
+_IPV6 = r"(?:[0-9A-Fa-f]{1,4}:){3,7}[0-9A-Fa-f]{0,4}|(?:[0-9A-Fa-f]{1,4}:)+:(?:[0-9A-Fa-f]{1,4}:?)*|::[0-9A-Fa-f]{1,4}"
 _IPV4 = r"\b(?:\d{1,3}\.){3}\d{1,3}\b"
 _REDACTIONS = [
     (re.compile(r"\[(?:%s)\]:\d+" % _IPV6), "<public-ip:port>"),

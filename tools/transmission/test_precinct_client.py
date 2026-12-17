@@ -251,7 +251,7 @@ class TestRedact(unittest.TestCase):
         self.assertIn("<public-ip:port>", out)
 
     def test_keeps_times_and_latencies(self):
-        text = "\t* Time: 2026-12-17T10:11:12.5Z\n\t\t- sin: 40.1ms (Singapore)\n"
+        text = "\t* Time: 2026-12-17T10:11:12.5Z\n\t* Time: 2026-12-17 10:11:12.5 +0000 UTC\n\t\t- sin: 40.1ms (Singapore)\n"
         self.assertEqual(pc.redact(text), text)
 
 
