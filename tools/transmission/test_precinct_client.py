@@ -2,6 +2,7 @@ import csv
 import io
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import threading
@@ -252,6 +253,49 @@ class TestRedact(unittest.TestCase):
     def test_keeps_times_and_latencies(self):
         text = "\t* Time: 2026-12-17T10:11:12.5Z\n\t\t- sin: 40.1ms (Singapore)\n"
         self.assertEqual(pc.redact(text), text)
+
+
+FAKE_TAILSCALE = """#!/bin/sh
+case "$1" in
+  netcheck) printf 'Report:\\n\\t* UDP: true\\n\\t* IPv4: yes, 203.0.113.5:41641\\n\\t* IPv6: yes, [2001:db8::7]:41641\\n\\t* Nearest DERP: Singapore\\n' ;;
+  ping) echo "pong from ban-1 (100.101.102.103) via 203.0.113.9:41641 in 7ms" ;;
+esac
+"""
+
+
+class TestRunScript(Base):
+    def test_outputs_and_no_public_ip(self):
+        ts = os.path.join(self.tmp.name, "tailscale")
+        with open(ts, "w") as f:
+            f.write(FAKE_TAILSCALE)
+        os.chmod(ts, 0o755)
+        root = os.path.join(self.tmp.name, "raw")
+        fake = FakeReceiver("fixed")
+        env = dict(os.environ, PRECINCT="home", RATE="50", URL=fake.url, RETURNS_DIR=self.returns,
+                   TAILSCALE=ts, OUT_ROOT=root, PING_INTERVAL="0")
+        script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "run-transmission.sh")
+        try:
+            for _ in range(2):
+                res = subprocess.run(["bash", script, "3"], env=env, capture_output=True, text=True, timeout=120)
+                self.assertEqual(res.returncode, 0, res.stderr + res.stdout)
+        finally:
+            fake.close()
+        runs = sorted(os.listdir(root))
+        self.assertEqual(len(runs), 2)
+        self.assertTrue(runs[0].endswith("-home") and runs[1].endswith("-home-2"), runs)
+        out = os.path.join(root, runs[0])
+        self.assertEqual(sorted(os.listdir(out)), ["netcheck.txt", "ping.csv", "sends.csv", "summary.txt"])
+        for name in os.listdir(out):
+            with open(os.path.join(out, name)) as f:
+                text = f.read()
+            self.assertNotIn("203.0.113", text, name)
+            self.assertNotIn("2001:db8", text, name)
+        with open(os.path.join(out, "ping.csv")) as f:
+            pings = list(csv.DictReader(f))
+        self.assertEqual(len(pings), 20)
+        self.assertEqual({p["link"] for p in pings}, {"direct"})
+        with open(os.path.join(out, "sends.csv")) as f:
+            self.assertEqual({r["link"] for r in csv.DictReader(f)}, {"direct"})
 
 
 if __name__ == "__main__":
