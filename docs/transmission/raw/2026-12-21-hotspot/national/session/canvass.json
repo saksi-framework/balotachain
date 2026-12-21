@@ -1,0 +1,984 @@
+{
+  "base_election_id": "tx-20261217",
+  "precincts": [
+    {
+      "precinct_id": "p01",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "04e3e9da51c78e7f03a11527b18f6f7bab1228f140f5aff6ce3a6abf00da290a",
+          "c2": "f835baf434158e5c3986933163ac647833f22abea45704607013f40b16a1a079"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "0888bbf58fb15219e2ca554c549cc37e0bd55d3878135a823ca8f5b4094d865e",
+          "c2": "0ce0d8600c9e11e1424a14011226165bd9f486973cbdca48ac34171484f3603c"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "da8c17888e3bab1413fb2adabcc6f3f6746ebb5fc8c8e909ecb5c21b18aa627c",
+          "c2": "b8e799996fb90fa4965471dc04275195246cd37b677e2ff638226ed9c2883378"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "02be0b3f5571af74da465c0223f4cf027928ac3028e4b025a662d65513747c12",
+          "c2": "847a11372e781835bb6e34534009c108f6a51fb72c21f8e631a83a89dd69322d"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "247ed2777954d124f7fd3453bfea02845ed59ed37644dda7f7caa62a06e1af7a",
+          "c2": "2685af0eb0d8ea52703df38dde998bdf884616c5c9ffecc1f947b5215b44f21b"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "2c0bcf2d445b6eab55213b9a55d0a1ab6fdebc75e6dcb2e3b71f2ac1bbc9a828",
+          "c2": "78e6e0dcd9b171f9cdc4a3cd4c34849c0b88ddd2213b79b1dda8ce4d3c126219"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "d427358c88cbd1cfdf89eb5136f53ef2393e507887fd1aa0dc533d6c19690374",
+          "c2": "68f5353e153f7743a89eb57e24b28ea84eecbe55b3505712add1094091684427"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "72a91111b81e198992555c44711488df9ee64871cfd9a876b63bf4c1cd9f8320",
+          "c2": "0c9ac1f2ff0deaa99fa8f0c2d54d3b5c7a8ba2543b71ba99a7a888293458c240"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "60eb1f0ae601b14eca73b7c29a1c001ab84e9dd0a904568d502e88ae51b3117a",
+          "c2": "5a14b73db36fefdb1e98ed6da429b506df6a8c5cc36bf9f5ea939f2677db401d"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "58d6fbe2457a5536e33404b0e4d2eef91f10565378419a4045f6b408661c5570",
+          "c2": "ac8b67588d2e4e594d375ea3e5d25d4fc14cd8b0561a5763fc794fab70f7bd35"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "762f3b56f7ce196e70392ee44d655d5ec478a7aa283063ff4ba1c9da2f078011",
+          "c2": "0440f23977490ca855596c4621de263fef7705202f22ed3a6945861f9f1fa33a"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "a882ceea3878e5403b2b2b65d6a93b151152ca3e166fa159d158e1434980c22b",
+          "c2": "626aec171601cbf05b26e221eaaf90cde381e3d9b069c75c75e9ef1ef37b433a"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p02",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "80ef9b8a5fab74a44e3553577c9f0c5566b72014fb1828adfe48064596630e39",
+          "c2": "cac2c1affa924ac62641cacd2af23efdd77dd8411d65afe23d9ec7d3a635b81a"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "aa7e13c9ed463a8157bc5e54ea2cc402adb241415c8920157eccfbe5bec94d7e",
+          "c2": "d64ab22b2ccc945fdca5b8e423adcf02b48430a6f86c7345c5c109b752c3c25a"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "06113af90d05c8257c31c5ac69ea6a4ff6c4a91a84ea14e14d89c64d7b8fd15e",
+          "c2": "a24486f2f31b7ec0be2214d80683b25f3e1915cf4aac9602da485637611e954c"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "2035d0742c0d58519fc2d35e40dd122aa68ce89b8d314f3d999b4a5cf1d79d59",
+          "c2": "7834c641f8a3d33341695b78c3ae1f46a88732994532002c7797a2bc9ef1037b"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "94f469e112c3367008aac10b561c9479c2a015cad07492337603f3cfb88d2b0d",
+          "c2": "20b94157a08715c063c9e4d428fb6422ddbea7c7ce74d6394e7af10be2647828"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "643c6dd689140b8b5a713c656e858be4f1edb3e69fecf587624e01c2a6871942",
+          "c2": "e612ff9ca01f55cc4adad3954e9b345065cc8bdce0cdb180d8f4fefe8b421f62"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "c6aae1adb7a232988b7ea4404d2b6fc70b7c872c47244685eee27fb9a7dcf936",
+          "c2": "1c8456b4cadec615f2517abf5a91a2d10dbc93c857a111b369dd30dfac842c4a"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "0092b74cdbedb01985f8d2dbd16a630ab163442e61dbd53cf3b2110b30049123",
+          "c2": "824005b0c45ae33b2134ebb4b8efcb257a89e6427de3a864021cd1a244d34d71"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "14e53e845683d4a62f9e6692453d39a1f1af447d883f9969186f86322ff1a746",
+          "c2": "7a511536cc833090020e03c768381179e795b866856766ef23077724420e3a6a"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "f032343611ff977f84828668350b598c300eb665ad67750b5893fc34ac6f8322",
+          "c2": "466dffc9c0783a16beaa8193f0c15c2f64b7ddc5a17d00c61d69f258267cea64"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "06d9cd690898d12845bc82b943f7f35965f6137dcb6aafb9895387f538af1104",
+          "c2": "a80aaf088055baa5ae10df0efeac8d1620d8b77a79b63bf244040655eaacc211"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "9226d106e921335ec7a16bda47d73236bc3720f43a6dd0a1a04ffb5a1bd4a31d",
+          "c2": "a488aee52379573aa92219338d5f61147df89c3856595b3e5eeaddf1aaaebd53"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p03",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "ae1823a28ac06e6a23fd9469c2b524eca028065fd140d870e13e16e0c0ad0675",
+          "c2": "e20863dcaddf6161a9b5d510b27cc30ea8ac6a5532a083dbd7a637f3c25dec00"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "6afa30f3625b21eb9921bda824396ed696ccd9aa12fe034762b1c829ba8de954",
+          "c2": "0c47c14d77bedb60f092ff744aff20a6020cc9fddd7b6e3416bcdcc453c08534"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "f423f2d639538bf3e3fda77e693c42b380b36b3c8664087303bb9b840f085e75",
+          "c2": "3a7e4abbc72ba609922f6c81ea2504038ed508f9fd9699701010412880dffe28"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "047cab6dfd7f621753124c117e3b38c168c3ea9c2d469e7703d5c037da038956",
+          "c2": "345ee28f25a422ac1491f198c52469a5feba24dcb5e405d730f764077a21cd08"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "62067fc208d312d613eff30ab4c00c7145e4df8d1433c2325560549435550248",
+          "c2": "fe75ee2feb2a2bbfb6b6e63bf55842769b65762b0809c0145e0b2b7818d9e91f"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "d05847b07cb29988ef14d8d35cc94790aea0ba61c7839bd0040983a85aee9a5e",
+          "c2": "80d15167c862e3d1abd788884203f9e7440a7c1b82dab297279207508af78252"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "2010685b149cd831f85c870083f31e0e4b044e11846b8090c66fc60a3c49246a",
+          "c2": "7a1a25af41140b9f173511bec0fee506c5f9fea866e7438708ea0a40f0ae4458"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "44d88902ef9d5c3a6e5b57dccb988d1fffb078e6a553acf494b43f4dcb51f70e",
+          "c2": "120fa43fbab5efbd382d8837ef2736da44614c9e72e65ed3ccf492e2ec382470"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "52a6bab5ab5f8c3dadc190b6cf6d0248918efffdc84df38eb5045dac1a32d011",
+          "c2": "74ef5e121a4cbe5a82aff824b9f5d1ab062b97f5727b0360d80b2cd370af5b37"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "a4588ce1a629c47d658b49fb2eb055b21d618e49032d1190d37966b339d71746",
+          "c2": "10922b248199ff66c79efc12e8872f78eb62277c0cf56e938dc6c9104b970f56"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "1ea4d7ee0c7f3b624410922bddbe718047a3e94ba3da57a077934c4235400005",
+          "c2": "a83b1430858e2beea76efa27a25165236c8ab96f25fe1e6b974b334670501572"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "729ba88c388d78f68944d6708addea4563e8d2d95645744970f834f69389ef39",
+          "c2": "08fb30d96297deeeae5d72db887d35c82fcd57b479d443758354515b19915244"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p04",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "b86ec20c602f4248ab30336537d7d839bcbbc1b72cfd95666cb8509a655cfa1a",
+          "c2": "264c532056bada9825a0c6cb7aa99821af197b425da667f7981bfb5a58165608"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "1e904512b5de259a08cd106627d996cf165a4fec22a57a01b04359168075c217",
+          "c2": "1c5461c5cb69dafb0e3ba2dea66d50bb5419f6534e38f5632946392f03468d32"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "3c7e270b6de1933d99ebb0e0d28770d2e81b8c8c62422f31bdceb38cd3277510",
+          "c2": "66609a0c9b5716d0879021d050a9af7fbfce6c27fbe3af932732d84ca86bd178"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "56c0d65b0bd1963c9f6788555607e01aaf0a11d1522c5a306d3709975d545c0d",
+          "c2": "8497a1c1c47d32bbc06ed1aa6a939932a0d5431d1daef4dfc10e883d9343e53b"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "34bbea16aa2a11ea1c5e9e57694c1db60db87106adfc9e1c2d1edbf761540621",
+          "c2": "ba4a9c05edb71664c6cf2485955042e5ce9edf56aa31e45041d4b34bf9d3fd74"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "c46a9287de91719c806ac254aa6c4508b97a7301bd788f3aeba3848ec9e93139",
+          "c2": "bacec6a55b01c1a93125a31cc808ce472b08795fa75ba793d91908ebddc9087f"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "6e3b2b73b34fe974c6a3269e890d88f3e7d7182cae6ccb46f2594383b5fb8e74",
+          "c2": "7abd9e9915e786e03e6d79a0764a2dd733017af591987f25c9979a15ebed2105"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "6c969c3a93f342b2a60b7ac3f19f4c21be0db6a2ad7e2e931cc19cb277abfd2e",
+          "c2": "5c55f81532ecdce1b1c4a0cdd53cba38380abc1ce87f4cb742cd6523187b8904"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "ce4efa3a0022efddf1cff19412ae96e0b58db04cf22d9536bee24878b5d76d1f",
+          "c2": "68cf08e274d19145e782cdafb5a625a8d15c4be7375f7f55614e9eb5e9a08d43"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "c2ff74fc55772c693965f844dd583161208797092c5642d1464ff5b0e4817b77",
+          "c2": "964f2417bb668fed19b469fcebab3416a0ed5769bf0c6d3858a3034a3abc890a"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "e8735660824d681173a91cac793c9613878b01102261c996c224b74eef698c62",
+          "c2": "1ee595843bf394c2c8c4878d6fcb1209bdfcf5fba137c16e8f09e39365c3893e"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "76b5deacb6e60a9b1ac0203ad35ff8259a7f0c28fcbe47c8b3dc0b7c92f92348",
+          "c2": "50ccda6e831793b2b64ba1aa85935cffed0a7acfcdcc3e39583ed1c85e1f500e"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p05",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "f0be6e5b32ec8402b0a2b2013da4dc83295dffd9dfb242072be192c4d4186f20",
+          "c2": "14464dedf1ced4c47e5c7e29f35ec9f825c1a2aca912f9b2c7db042f7ef0aa5e"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "f61c12d15f13c9ab312daa394a34f97162f3652425af69051dbb1396963c2f6b",
+          "c2": "823a8567454e0a938e2f53347f50c69eff4d24b62bfefceca40731dd53604a17"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "cedc02dfa8c2284583a5fe0a7ca35b7c3881644f2f3129a5a5a121958b3e6a65",
+          "c2": "865f06311899eba82b460d5cafdf949c07ee2874fa90075396a0db2a9879172c"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "3400948ef666c8bbaf25b71e94a73775f4404cb5ea576344540deb3ab6ced44c",
+          "c2": "9ebec5a32bafa1fd74fbecc4553bbaf3b241c9638ed7cdec35540fcb12388909"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "a4975cc4c9672e7200cf9194e7742f536c96fb1be48f96690f31f15da8522842",
+          "c2": "164916805bedaa3c40572f5cf29cda77ffa1cdcc8c442510fa47c21c6a47594d"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "9a7b60f89f829a43330ff0ef2acbb6b06bd1de0d8b382481cfc8a6386eec882f",
+          "c2": "486f77bc69ab81929e07a4056d750c61c21e806059a483448e955a447332fa7e"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "3c04d0c5e254cc30502c99795c4b80c07769ced07ccb4fe41268f2067245d660",
+          "c2": "e2132fab0ef8f43f3d2ff1083b179be392030c4aed034f4d28b0450c250aee29"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "4a20fa37c80d9214b176eb3ef6473d6dbc059d7a1a1209b5956639659a3d2d34",
+          "c2": "6c387db061acdeb36dff2d8a59ccbd78670bc189969303eb2d69a0c04cd2757f"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "9c30d4976a7f1dc6b329dfc6dba5bca9a3ecc6410eede8112b29296c7d7bbf6b",
+          "c2": "9ea45c2cb5d9106f0ffa831613e1b6a6b08fb95cf9405713a37f62866ff14d44"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "5cd2ea1b9e6250f210d6525e84b7e1d33ee3cf428e2cca0ae265492ec7871727",
+          "c2": "0ab9a959856b7506cefeada42366853315249c48b966c8df192c707f8a70f613"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "00babcb57a394a960103a765711b38fe3b3877a0a7f0458114aabec593966b47",
+          "c2": "708dda614eebbf55ac0d21e671d117d3bf2d4021b3176a972669c8c5df9eaa56"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "6c8452227db5802ad6536b42b197081d194639d37887eaa214e7f6e30a794f45",
+          "c2": "d0b5c74d98d345e19f2a0ce47fbadbd20134d5dede6231e479ad0376e7d22305"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p06",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "f66e10e8fbfdfa33fc6029bb65525e10307011d6771315ef997bb70f2c3be069",
+          "c2": "76ef76fe6932d6d5a5c9427af5b73164c363109f56e412d37287a3752952c81e"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "50f14f03e91f4660a112769f89b093cce9c5e8b51b16181c4127ab85e9017f31",
+          "c2": "bc6806b80e42247904518fde5e12968e92150e95d07773d26638024244aa7615"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "3880a876cdd5d978cf20d26b7aa4db9db673a35e9b868e57076ec220aa28f41f",
+          "c2": "b6fa83ad21c2a6fbcbcc515583377c03cb16a187159f9e8a584f1fbcc0dea515"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "64a5b9929fd5ae043e452d70a3e3d033147a15a9b5e037ab9c7146db90088f56",
+          "c2": "d6a5d035b2615237a5134e034b0b7bd0e947cb21f78a8ace3c46ab580712db1a"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "c0fbdbd2fbcf18b220ccac556c8d9e7cd568b8fc3ca128ad0c238ded90c58043",
+          "c2": "e8b7fe7622c537aceb1089167cacfbe4a3218ac8d95d878e7c3d14f5d5d28c6c"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "16f5a48e49af5764591e3928e15e1b8d70ba295779c65647e4e6b11030f83008",
+          "c2": "0c0f25e2835cbf4219948de99a6a6b3077be6212da14f904803e7e90743bbe1b"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "d64d953d3d48e3ef8f9f59049bbe7b29fd7027273babd01cbfcf4d8ee3f52c3c",
+          "c2": "b6b7d457ce339a7a20ac1bd53fae40bdc148c4b21b8b5522a1ed395a0817143c"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "8a3583fabc4fa9376bfa529a271c4351d32d1126c816b6642288040cff3ecb13",
+          "c2": "5c345f5e0bea7b65ecf834562c347324d5f56f769d27c235ac725a3a63fc0c20"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "82428a086abc1c9c4647e316089ccf4fda27f4789747711bac3f1ac2b965492e",
+          "c2": "e0ff272939c3b44d332aceda3563e09149f58a2792320fc95a1202311fa36822"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "48a8b42d6e44f99386aa6df5ce18279ccb849db5a6a94b72b92f594cedab6c33",
+          "c2": "26d4ed94b07b34039280f606a51fcafa4d92ead5cb346db7b3550bfbb82b301a"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "88fbadcc2c5b2d8ff94f4252f31d3501cf05d5c4c3f3f57bfc043147e3dbfe40",
+          "c2": "ce1fbf219c5e36482687cf982e7583460567dceaa53b2a1b9713adfa06b8a127"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "2c84ec4b19f0af42a563532a849b2c4ab0bcbecf51f84200fbf2c868b0792a2f",
+          "c2": "363842380b85a6ff92c91a071ab0b6dfebebe0d257176441cedefa426c48b265"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p07",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "ce81e2b3e65de608dbbcfc681c85eb7032104ec3cfa3557e57200b84807f5f5c",
+          "c2": "b6abf6894367e9d60f8c187dda7a95bd3abd1ad5183a8dcef5273f30d7309b65"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "f4e0581feb2f826371f9cd5144918c791a4689a591180e7df844c60b9e9e8755",
+          "c2": "f06ad04577d13449269232d6b554671c1a78e55cc54af81e6c2950f3f2cebe2a"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "bab0f19051ac7ef8af476a38640a2196c72000ff0ebb0f7c579f4f312e4e435d",
+          "c2": "c8630d336aae8a345af0b73b190e389698a3f637252fe7046ab256949c6da340"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "6a2fa749093ebc82d5c2bcdd10a568bedeb040c1f2b1ffa6ecaad53dc3feb37b",
+          "c2": "cc99b7d22cbfc2f500a7b8d2cf313da0b3bc997453ba630d045075a8daf4645d"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "2816db4058942561b9e8b975f197e152d5c4e84ac23f3cc94c670bc0fb17840f",
+          "c2": "40c66a2f33226c15f2ac7d42b4926e9f136d43736e944f8c2e5cf6ce1615a149"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "18e575e09dda417a117c5f49a145dfcc9a13b2d44250bf81719ef94103c9481b",
+          "c2": "6097e38856ea8870c9689d8bd2a983151913664b38b26f71e67a6b5ee7788774"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "303416863ee2cdbd0d53dff520876a0c48e1ec65c250b6583a972b5ba5990609",
+          "c2": "d4f3f82975edd5fe295c938f892eb53fb09ef9fbc32c0f8180c5cc66a08c9407"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "a8e4831b583b370dd1ae4697072b4a1df93b4b5b94d8b592d4f659038b3ed76d",
+          "c2": "529b723b530c2b180af22350d899b97452ea0581fbc9cea0071ea383de4cdd47"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "40cb26b771821eb618921250af1a34ddac27a7b68d50d3511ade6297b0931c16",
+          "c2": "b4467a428bde65f5ff7aab4acbface846bf2e49895e8d3d78eaabfdfd5d7c216"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "3c8770ddca18fe79a4981dc7dc750cbd67c627d3de757e6c96c3c84081071a64",
+          "c2": "782873c1067a3c1987889c6c2cc37573d46ff64ef0088f030c62bf7f43d97401"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "ac312b0610b3b4481a40f8e2ed2b763930bdd20e84839e493e76421c942eb65c",
+          "c2": "00372325383ff26927c8371d0a59808c403b03a829b17a21485172e7961d8f12"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "ca9e56a676c5aa11d42867d2f2e0f3aa5eae8b56f032ea900573364690ccab33",
+          "c2": "3edb3be5323f06b60c883db0b5ff0903b506b1773433c9350251ec7261de6c2e"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p08",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "7634ba9747ce30791f408df72cab8e98555a6d7431aedcbdb7938d3de9e93e79",
+          "c2": "aa9dfddf352ff929ab108013e298fa94f84da02d93dc4e3ce573f7f58ac8675e"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "0c3d8e95da6a90ab39a72cde5ce694cac953b73ae7b43864239dd7ab61e20641",
+          "c2": "5c4e9df787dc7c39e06bb875ed0ec8be4296e67af1471d587afe4d13922c892d"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "18b29b28fcb2b8dae1fdf0685a4c33ce0d43983268087723eb6d1e652beda407",
+          "c2": "f8647fd46fd367516bf6acd45bdb08e4ffc21e135a19462b59cf28ac6ed85d16"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "debf77cfbc01c25c5bf0df2ad20ce0c6ded844700f1fef7cd403aa5d7ea20d13",
+          "c2": "803ccd47b63711c0677d70dbff4a7b5433b4fb831333550a8ee7e33f94edac6d"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "76c9566afe41bb954ad4d930cdfb296317807bfe305f25a592969519ded1e406",
+          "c2": "28ca0aea0302a1ed52115b0889b62604cfe7e5f3609045f146628ae396ff0267"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "169ff838009e1b3caaa0ce7b7bea2788468fbf33c2bf4f523828f1326b897858",
+          "c2": "cc8f94be904dc66e45d218942cec18bb9dfff62612cb6c4936363e6691862221"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "468c7c1cfac751c6b66211ebf843e56d95cfd6de5bccf3fd1f3f4f4c91650d0a",
+          "c2": "1868360885dafae5456e44e89a5ceb31cadfbc08eea42da0bf9ed632fb8c7b1d"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "8087bea389b20b1a0a4fc129265fe3947e40bc4f485e394daf69910e3bc0af3a",
+          "c2": "5c5744ab0fdd8956dd7eb404d3a636a9e8fb37bd90bb64edd5502289d400fa66"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "fe01c4dfc305d71c153a37778f712ac1a726742f9aa56fa69fb833983acaba43",
+          "c2": "a0c0b39deee4227699b8558e04ec41287ddfc17cb789a0369d6c81d1bca67e06"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "789b8138af834ec1de159c2a132b23bedaf3ea06c98c94e7a604231764da5369",
+          "c2": "b0a907b9e155977d934ffd1243318940d8f21cc07e837e48c387010611c15d28"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "4a5d0d363b27776378da0ffed897a57a0680368668b359574f865e7d605a2964",
+          "c2": "38d41a0af6378e4da914d93d7434fe4da301351812f9422640a66222ff3d6a14"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "d8bc98f5b4ade5743d4ae7c26fdd301a92f9bf7aea4ecc7e6c174264fbe40105",
+          "c2": "6ec5f0e61486c20118cad6d66572c8d14500d58bae3fddb22ea36793d235f262"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p09",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "781eaab4f08c9f6eed10e5d0998237be55b67bff07f392c3b2f2348b0f870c51",
+          "c2": "38af09cdffe1bfc93b7555a8d964722e6e830636d1350151d3c77fae68752c5d"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "6647355b212a7cd34daab20d9c2fa0b216129e6270c04cd8d3ec67e979ba6404",
+          "c2": "006d2d1142e7999ddaf4a389564dc45544698873dbe78543bca28fd2736b1859"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "dec1b07f02975588628d1b58dcf528f08241bb3e3a88d972ca2b0bad59c1db45",
+          "c2": "be2c880a6d54f12988ef1e8529fa566a97c9ad118d81047f0d82d31657aedc05"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "0c363f1dda402890d0b24dcd2618694031a623c3848b3eca67bc742caca2474b",
+          "c2": "c2fb0d259cd79aff14c592c7a60b4bf790502cf5c7e48ca0377f9ec1da0c474b"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "664d3333e445374ca0f74c871f7eb47f9bef0093c83aa5346751047472e33e54",
+          "c2": "ae7514f63f50b7988d2472023051a6ce49041db6d03c658d19f86eef4bc0aa06"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "b44a5477f0da9c8c210f98faf30c0a0669b88886adf4a4e79d78cffaef9b077e",
+          "c2": "863c156340d2dcb9424d0de160ced2ddbb3743287783a64cb9eef5958155fd0e"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "16e7909d6e0dae0120cf795f3b2c6d24b719344c6ed6912f1d96a8c02586e132",
+          "c2": "88b5c76ac41c414cb4ada12783c716b83163d5162a490c0d848be4894be51614"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "d8d2450a0222e7c0066ffc931387be21aa88f9715fc074434ae27c2286c2c476",
+          "c2": "e6fd87b92bd574fc6387b6f029320ffe87279d094e7b4b9c59d8c7cac54ff651"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "fc8bd3cf8f053459db998d22c553821d02502a2b2a92dddd799c8a93e174fb7c",
+          "c2": "4e5631b543ca425094f702804b0175bffef744d78327ec24622997b767ee1f78"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "bec66ad33a78fd7b44b72ad9047269423069313e2b090a92f04ca37fe4c6054d",
+          "c2": "a63745de55ba09a2841477f2a616e86ce3a59ddf8baeec1ccdc5490ee486cb01"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "2880cd051b8799ef1df428421605712f73bf43b375f85dabff5b2b103bc03f1f",
+          "c2": "a84fdb00252fa165475649868ff788df8e7696fd97e3d8a10f589045192e2f07"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "8e06b98f4fae3f749835c4ebf1c0021e8afd806eb0c01191597f3f8f750d166d",
+          "c2": "f8c0fd46875c48289fc4d7f6354f027433c9fabb223ba21a014b893078044636"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    },
+    {
+      "precinct_id": "p10",
+      "records": 300,
+      "verified": 300,
+      "aggregates": [
+        {
+          "contest_id": "president/cand0",
+          "c1": "0c7422acee36b98db5e1ab108236cee221300ffefe2112800cc73bffef0ba810",
+          "c2": "72be5f624e1327f24746f262f60fdf3f8007963a7372b93876a3dd639080f715"
+        },
+        {
+          "contest_id": "president/cand1",
+          "c1": "c4b871a2295af8c41ed00a27fd05bd9d144627c93ac6711944947785cf730f05",
+          "c2": "80803839776f0c8f806f377a9358a42c4f718c16a88139cf708d18d8aa157f17"
+        },
+        {
+          "contest_id": "president/cand2",
+          "c1": "e0d011044ed0ac20067def7dd70b03929ff5d2d6cdf11fcf0991c8cd52800466",
+          "c2": "b684af7e35f686013b70c3e2cc5f334c034524d1a7936862ae3f47862b478f36"
+        },
+        {
+          "contest_id": "president/cand3",
+          "c1": "107fbf92b0f93b47bdcd1d63930747d34738e8c9135518735a9c4d3bcf755214",
+          "c2": "7a6cc005089d28bd40b11ed00ae9bb007a2c4dbd579973702ce2c285c3a36606"
+        },
+        {
+          "contest_id": "vice-president/cand0",
+          "c1": "d6b9595aeadb6a4d9f709a8e486e822cbda847a332ff5d1521e611700d0d3e10",
+          "c2": "fe64296b02e8107a691df40562fff25b36173bf2c202fef47667b8a8b6bdb75b"
+        },
+        {
+          "contest_id": "vice-president/cand1",
+          "c1": "1850b4c85b7e1805d7a5b35aa7d73704921c7723d6f6fef6502dc1b2743d656e",
+          "c2": "e6d938f75eb130c76e774db421ac10068add7ae18876a364270da1bf8b995f6d"
+        },
+        {
+          "contest_id": "vice-president/cand2",
+          "c1": "d6986a276157ac4c5f7ae6d8d2edbd42b162bf464c0e7cb726b1804283e9d928",
+          "c2": "e203578a9c85e0ce10b69e3f366425a4a8523224f55a292936908330c7d90558"
+        },
+        {
+          "contest_id": "vice-president/cand3",
+          "c1": "1cff33b52e8de2767190af252cd74dfc26d91ad902e183e61bbe6bea6a00760d",
+          "c2": "0a042ad42226cb17e92b8604e04e140191fd27c3b383100370a211109730c473"
+        },
+        {
+          "contest_id": "senator/cand0",
+          "c1": "d45c9ff1f9e26b022f44dcc571a1ee553360e53f3cf4fa395a0363e6a4e3b526",
+          "c2": "5072fcbe84c4ba3b1dffa4b78b74cf7b8fbe1a12740fb44a6e72630155291b61"
+        },
+        {
+          "contest_id": "senator/cand1",
+          "c1": "b03f2ebc3c01aef532a9ee8231cba5921ce4c507db169feef26517a8a21b2a2c",
+          "c2": "145a4633dc9f0bc813d954ca6f54b5f2e3a0f01f329dc1e1affa33d1f4ace850"
+        },
+        {
+          "contest_id": "senator/cand2",
+          "c1": "fc4c9e0bb7f4d5ed733f79d1f7c9458fd4f420d9d28763d654ac21e103e33831",
+          "c2": "4c69fdfc4d9163ee683af78d7e4786f189904312ace702856eb1649c9c28b629"
+        },
+        {
+          "contest_id": "senator/cand3",
+          "c1": "7e4012d454b5759504f36bdea700f934192fd2028a86e79d95fd7c517c4c7c76",
+          "c2": "262b4f853b4c72658d8c99deb33cb8fa4ba9e295c2e5cd4c85fdd8fa5a21c92e"
+        }
+      ],
+      "signature_ok": true,
+      "recompute_ok": true,
+      "E": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "audit": "pass"
+    }
+  ],
+  "national": {
+    "contests": [
+      {
+        "contest_id": "president/cand0",
+        "c1": "d435974d4deed4d13b5dc3d2a32a01036344911769f7ce93190bb56fbd610e03",
+        "c2": "d40288c3a248656a909d8fd8b92e1f14f630625a17d4a0333644351b7602311e",
+        "decoded": 490,
+        "ground_truth": 490,
+        "E": 0
+      },
+      {
+        "contest_id": "president/cand1",
+        "c1": "fcdff7c0103719bf62e979ef8bcf577b4af8305222356a35b229786db797696b",
+        "c2": "081bf657d0d7def7275f377d9f934d583fd84e822deea24ea3ee14ef5dc7010f",
+        "decoded": 180,
+        "ground_truth": 180,
+        "E": 0
+      },
+      {
+        "contest_id": "president/cand2",
+        "c1": "f42f129ec8e3f8e39fc15fa238f773e95ad7bd209fcd5abcfca2bc55a905d615",
+        "c2": "4427a2a1871c15c032995703430caf20211e438ac20fe60a7f502b77a06ebb4a",
+        "decoded": 170,
+        "ground_truth": 170,
+        "E": 0
+      },
+      {
+        "contest_id": "president/cand3",
+        "c1": "246c33f41e26dd40333fbe9ecc95fcd628a5aeecdadc1a6180fb34e5dbffa831",
+        "c2": "4accc3607cc21d9429338b65e77a257fcbc60dd8bc05cb29b8a838257127011a",
+        "decoded": 160,
+        "ground_truth": 160,
+        "E": 0
+      },
+      {
+        "contest_id": "vice-president/cand0",
+        "c1": "42f95b98e2b3f2d02be1b41c0b2ba0af42f530f876e95fac68391a24c4ef6822",
+        "c2": "701c7aca1eb60b0793e12c006842e145da3c346c43e4f44384573185e01f5d0b",
+        "decoded": 485,
+        "ground_truth": 485,
+        "E": 0
+      },
+      {
+        "contest_id": "vice-president/cand1",
+        "c1": "a09f943de098829f9f4591215b659f4b6e11c27280ed0137e7867a73a981665e",
+        "c2": "1ebfd1c003b708f45a77c9ca068dc7358649e12c8b4906ffad97c68f2e04c40e",
+        "decoded": 186,
+        "ground_truth": 186,
+        "E": 0
+      },
+      {
+        "contest_id": "vice-president/cand2",
+        "c1": "acd3098cd88d1b4becaa16ef00b74b8d104fc4dcc0a49d88cce33d5093469d41",
+        "c2": "2c0d27bdaaf0afec0f5a4311b537ae6876a68ef66d3fa62c7934ec1279800362",
+        "decoded": 172,
+        "ground_truth": 172,
+        "E": 0
+      },
+      {
+        "contest_id": "vice-president/cand3",
+        "c1": "00bab83a61f6d4c78764bffc3642d221f33f813ed9691b59ebeba557a54e7173",
+        "c2": "3c99c9432b059845f6ac2ec629ad9f61902dc073418d08a1e54a19fa9a759d5d",
+        "decoded": 157,
+        "ground_truth": 157,
+        "E": 0
+      },
+      {
+        "contest_id": "senator/cand0",
+        "c1": "447d13356b218a559cc13025c8278703f2325ecd0eff58057d930c8305893d7b",
+        "c2": "e4d46e45a6c8724897f3586766ccbeb8dc234c1055eb49039a424b5602c5886b",
+        "decoded": 480,
+        "ground_truth": 480,
+        "E": 0
+      },
+      {
+        "contest_id": "senator/cand1",
+        "c1": "acb15de3bd91e6cd6c7a26a83db3aa381ffc0ba96420cb0ac0ab27bc6da34638",
+        "c2": "c4f7c83ba2f0fc8dba0730f8b80ad5e325da420ae7cb9b537b07ea22e549ec69",
+        "decoded": 193,
+        "ground_truth": 193,
+        "E": 0
+      },
+      {
+        "contest_id": "senator/cand2",
+        "c1": "a44e0247288aa4e63085a4c591b07e67f01cdc68528500549ef72f800034b646",
+        "c2": "acfb8c1b5b093aac46fe9bbd9526c6286d585aa04ee796491e37f5a881dcee3e",
+        "decoded": 173,
+        "ground_truth": 173,
+        "E": 0
+      },
+      {
+        "contest_id": "senator/cand3",
+        "c1": "2a6b2fe29271823a95806110d67bf791bc5f0e73e4098bd55d3beb7da58ed925",
+        "c2": "48bfa25162c724e04578fcf5c9321bb187670772d929980a2cfeb8618613e14d",
+        "decoded": 154,
+        "ground_truth": 154,
+        "E": 0
+      }
+    ],
+    "pass": true
+  },
+  "checks": [
+    {
+      "check": "canvass.registry",
+      "verdict": "pass",
+      "reason": "10 returns, each for a distinct registered precinct of tx-20261217"
+    },
+    {
+      "check": "canvass.completeness",
+      "verdict": "pass",
+      "reason": "all 10 registered precincts have an accepted return"
+    },
+    {
+      "check": "canvass.signature",
+      "verdict": "pass",
+      "reason": "every return verifies under its registered authority key"
+    },
+    {
+      "check": "canvass.precinct_recompute",
+      "verdict": "pass",
+      "reason": "every return equals the recompute from its ledger read-back and close reference"
+    },
+    {
+      "check": "canvass.national_sum",
+      "verdict": "pass",
+      "reason": "product of 10 accepted aggregates equals the national aggregate"
+    },
+    {
+      "check": "canvass.accuracy",
+      "verdict": "pass",
+      "reason": "10 precinct audits pass with E = 0; national decryption of the ledger product gives E = 0"
+    },
+    {
+      "check": "canvass.nullifier_unique",
+      "verdict": "pass",
+      "reason": "3000 nullifiers, none in two precinct ledgers"
+    }
+  ],
+  "pass": true
+}

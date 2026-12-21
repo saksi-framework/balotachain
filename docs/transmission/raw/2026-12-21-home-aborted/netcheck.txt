@@ -1,0 +1,39 @@
+2026/12/21 21:41:11 portmap: monitor: gateway and self IP changed: gw=<public-ip> self=<public-ip>
+
+Report:
+	* Time: 2026-12-21 21:41:13.835194+08:00
+	* UDP: true
+	* IPv4: yes, <public-ip:port>
+	* IPv6: yes, <public-ip:port>
+	* MappingVariesByDestIP: false
+	* PortMapping: 
+	* CaptivePortal: false
+	* Nearest DERP: Hong Kong
+	* DERP latency:
+		- hkg: 51.9ms  (Hong Kong)
+		- sin: 65.8ms  (Singapore)
+		- tok: 70.3ms  (Tokyo)
+		- bom: 126ms   (Mumbai)
+		- dbi: 153.9ms (Dubai)
+		- sfo: 174.8ms (San Francisco)
+		- syd: 174.8ms (Sydney)
+		- sea: 178.6ms (Seattle)
+		- lax: 185.2ms (Los Angeles)
+		- den: 203.9ms (Denver)
+		- nyc: 214.5ms (New York City)
+		- dfw: 217.3ms (Dallas)
+		- ord: 219.4ms (Chicago)
+		- iad: 225.1ms (Ashburn)
+		- mia: 228.4ms (Miami)
+		- tor: 229.6ms (Toronto)
+		- nue: 238.8ms (Nuremberg)
+		- par: 251.3ms (Paris)
+		- lhr: 257.7ms (London)
+		- ams: 258.2ms (Amsterdam)
+		- fra: 267.8ms (Frankfurt)
+		- hel: 268.6ms (Helsinki)
+		- waw: 272.6ms (Warsaw)
+		- mad: 276.6ms (Madrid)
+		- nai: 294.5ms (Nairobi)
+		- jnb: 322.5ms (Johannesburg)
+		- sao: 342ms   (São Paulo)

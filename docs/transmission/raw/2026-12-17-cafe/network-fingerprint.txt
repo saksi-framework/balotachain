@@ -1,0 +1,1 @@
+venue=cafe date=2026-12-17 13:32 public_network_fingerprint=24d7ec96c907

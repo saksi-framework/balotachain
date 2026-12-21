@@ -1,0 +1,2 @@
+carrier=Smart (Philippines) radio=LTE source=stated by operator during the run 2026-12-21; phone hotspot over Wi-Fi to the MacBook
+unrelated CI job on the national server 22:46:11-22:51:34 overlapped 140 returns; total median 2293.5 ms during, 2297.5 ms outside; all returns kept.

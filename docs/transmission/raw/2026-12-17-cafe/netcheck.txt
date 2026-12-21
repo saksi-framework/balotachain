@@ -1,0 +1,39 @@
+2026/12/17 13:22:50 routerIP/FetchRIB: sysctl: cannot allocate memory
+
+Report:
+	* Time: 2026-12-17 13:22:51.840425+08:00
+	* UDP: true
+	* IPv4: yes, <public-ip:port>
+	* IPv6: no, but OS has support
+	* MappingVariesByDestIP: false
+	* PortMapping: 
+	* CaptivePortal: false
+	* Nearest DERP: Hong Kong
+	* DERP latency:
+		- hkg: 46.6ms  (Hong Kong)
+		- sin: 61.3ms  (Singapore)
+		- tok: 72.8ms  (Tokyo)
+		- bom: 134.5ms (Mumbai)
+		- dbi: 135.9ms (Dubai)
+		- lax: 163.7ms (Los Angeles)
+		- sfo: 183ms   (San Francisco)
+		- sea: 196.6ms (Seattle)
+		- den: 196.6ms (Denver)
+		- nai: 196.8ms (Nairobi)
+		- fra: 209.6ms (Frankfurt)
+		- lhr: 211.7ms (London)
+		- par: 211.8ms (Paris)
+		- mad: 213.4ms (Madrid)
+		- tor: 217.2ms (Toronto)
+		- ams: 217.6ms (Amsterdam)
+		- dfw: 220.3ms (Dallas)
+		- waw: 227.6ms (Warsaw)
+		- ord: 227.7ms (Chicago)
+		- iad: 231.9ms (Ashburn)
+		- jnb: 232.6ms (Johannesburg)
+		- syd: 237.4ms (Sydney)
+		- mia: 252.7ms (Miami)
+		- nyc: 260.4ms (New York City)
+		- nue: 277.6ms (Nuremberg)
+		- hel: 289.7ms (Helsinki)
+		- sao: 348.7ms (São Paulo)

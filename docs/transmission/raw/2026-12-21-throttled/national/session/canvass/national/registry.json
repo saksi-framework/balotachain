@@ -1,0 +1,42 @@
+[
+  {
+    "precinct_id": "p01",
+    "authority_pubkey_hex": "647038ae64c34fab55b313ffacb8450cdacd5c1bb5c4ffe88e9451d2d33ef054"
+  },
+  {
+    "precinct_id": "p02",
+    "authority_pubkey_hex": "522add30dd2a2d0a18c9cd3054394f85da305ca32c4023ea858e77088706e424"
+  },
+  {
+    "precinct_id": "p03",
+    "authority_pubkey_hex": "4e8c18ef51efa9da7f51e648976b0bdde01a33c23fe1546c2373c71d14b04501"
+  },
+  {
+    "precinct_id": "p04",
+    "authority_pubkey_hex": "0addb11759d75c0da90d5d9d8d6c479bed08a05596e0988474c4443e59eb256a"
+  },
+  {
+    "precinct_id": "p05",
+    "authority_pubkey_hex": "e0082c8b1e10b9fcf91457617a831cd3963f699dd1e650f56a6528e8a18f7920"
+  },
+  {
+    "precinct_id": "p06",
+    "authority_pubkey_hex": "9271b74c49a34097b0defd4ab418c682deacc2de29e01c1d2afc9387daa82a5d"
+  },
+  {
+    "precinct_id": "p07",
+    "authority_pubkey_hex": "90be96c3cf9c146221e11bac13691dabc1f2e2997117d73138df0427bb6b844b"
+  },
+  {
+    "precinct_id": "p08",
+    "authority_pubkey_hex": "6ad14065d7421513ecb8cacbeff3a6d11d990149efb78523ff39f8ba47298b3a"
+  },
+  {
+    "precinct_id": "p09",
+    "authority_pubkey_hex": "92c5c9c98b3c4585fcfcf2ae2559866b5844882dc1e6e12ffa87790037e9407c"
+  },
+  {
+    "precinct_id": "p10",
+    "authority_pubkey_hex": "484d4fe6b1a2d1d00dea788c67523bdeb7bc7d2d9076396f9917b60d268f212c"
+  }
+]

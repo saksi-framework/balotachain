@@ -1,0 +1,65 @@
+{
+  "election_id": "tx-20261217",
+  "contests": [
+    {
+      "contest_id": "president/cand0",
+      "c1": "d435974d4deed4d13b5dc3d2a32a01036344911769f7ce93190bb56fbd610e03",
+      "c2": "d40288c3a248656a909d8fd8b92e1f14f630625a17d4a0333644351b7602311e"
+    },
+    {
+      "contest_id": "president/cand1",
+      "c1": "fcdff7c0103719bf62e979ef8bcf577b4af8305222356a35b229786db797696b",
+      "c2": "081bf657d0d7def7275f377d9f934d583fd84e822deea24ea3ee14ef5dc7010f"
+    },
+    {
+      "contest_id": "president/cand2",
+      "c1": "f42f129ec8e3f8e39fc15fa238f773e95ad7bd209fcd5abcfca2bc55a905d615",
+      "c2": "4427a2a1871c15c032995703430caf20211e438ac20fe60a7f502b77a06ebb4a"
+    },
+    {
+      "contest_id": "president/cand3",
+      "c1": "246c33f41e26dd40333fbe9ecc95fcd628a5aeecdadc1a6180fb34e5dbffa831",
+      "c2": "4accc3607cc21d9429338b65e77a257fcbc60dd8bc05cb29b8a838257127011a"
+    },
+    {
+      "contest_id": "vice-president/cand0",
+      "c1": "42f95b98e2b3f2d02be1b41c0b2ba0af42f530f876e95fac68391a24c4ef6822",
+      "c2": "701c7aca1eb60b0793e12c006842e145da3c346c43e4f44384573185e01f5d0b"
+    },
+    {
+      "contest_id": "vice-president/cand1",
+      "c1": "a09f943de098829f9f4591215b659f4b6e11c27280ed0137e7867a73a981665e",
+      "c2": "1ebfd1c003b708f45a77c9ca068dc7358649e12c8b4906ffad97c68f2e04c40e"
+    },
+    {
+      "contest_id": "vice-president/cand2",
+      "c1": "acd3098cd88d1b4becaa16ef00b74b8d104fc4dcc0a49d88cce33d5093469d41",
+      "c2": "2c0d27bdaaf0afec0f5a4311b537ae6876a68ef66d3fa62c7934ec1279800362"
+    },
+    {
+      "contest_id": "vice-president/cand3",
+      "c1": "00bab83a61f6d4c78764bffc3642d221f33f813ed9691b59ebeba557a54e7173",
+      "c2": "3c99c9432b059845f6ac2ec629ad9f61902dc073418d08a1e54a19fa9a759d5d"
+    },
+    {
+      "contest_id": "senator/cand0",
+      "c1": "447d13356b218a559cc13025c8278703f2325ecd0eff58057d930c8305893d7b",
+      "c2": "e4d46e45a6c8724897f3586766ccbeb8dc234c1055eb49039a424b5602c5886b"
+    },
+    {
+      "contest_id": "senator/cand1",
+      "c1": "acb15de3bd91e6cd6c7a26a83db3aa381ffc0ba96420cb0ac0ab27bc6da34638",
+      "c2": "c4f7c83ba2f0fc8dba0730f8b80ad5e325da420ae7cb9b537b07ea22e549ec69"
+    },
+    {
+      "contest_id": "senator/cand2",
+      "c1": "a44e0247288aa4e63085a4c591b07e67f01cdc68528500549ef72f800034b646",
+      "c2": "acfb8c1b5b093aac46fe9bbd9526c6286d585aa04ee796491e37f5a881dcee3e"
+    },
+    {
+      "contest_id": "senator/cand3",
+      "c1": "2a6b2fe29271823a95806110d67bf791bc5f0e73e4098bd55d3beb7da58ed925",
+      "c2": "48bfa25162c724e04578fcf5c9321bb187670772d929980a2cfeb8618613e14d"
+    }
+  ]
+}

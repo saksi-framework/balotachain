@@ -1,0 +1,9 @@
+run 2026-12-21-hotspot session 2026-12-21-hotspot -> http://ban-1:8444
+column            n     median        p95        p99      worst
+transmit_ms    1000     77.342    174.789    244.127   2400.449
+verify_ms      1000    125.501    135.326    140.209    163.684
+commit_ms      1000   2014.104   2017.466   2064.368   2105.941
+server_ms      1000   2140.273   2153.146   2188.681   2234.721
+total_ms       1000   2297.179   2499.852   2624.219   6939.938
+theta_ms       1000    171.757    198.860    230.988  -2088.572
+sends 1000  failures 0  retried 0  links direct

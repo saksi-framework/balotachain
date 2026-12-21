@@ -1,0 +1,1 @@
+venue=hotspot date=2026-12-21 23:08 public_network_fingerprint=cd7f404db761

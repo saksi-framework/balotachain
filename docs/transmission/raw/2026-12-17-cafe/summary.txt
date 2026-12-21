@@ -1,0 +1,9 @@
+run 2026-12-17-cafe session 2026-12-17-cafe -> http://ban-1:8444
+column            n     median        p95        p99      worst
+transmit_ms    1000     65.322     69.412     79.017    335.445
+verify_ms      1000    125.653    135.016    139.437    145.028
+commit_ms      1000   2014.472   2017.346   2058.544   2101.474
+server_ms      1000   2140.607   2151.372   2182.500   2225.888
+total_ms       1000   2271.824   2288.123   2337.737   2809.944
+theta_ms       1000    128.362    150.719    153.354    418.823
+sends 1000  failures 0  retried 0  links direct

@@ -1,0 +1,9 @@
+run 2026-12-21-home-lan session 2026-12-21-home-lan -> http://ban-1:8444
+column            n     median        p95        p99      worst
+transmit_ms    1000     10.078     55.972     61.880     66.996
+verify_ms      1000    125.769    137.145    157.510    314.945
+commit_ms      1000   2014.041   2017.311   2070.210   2103.609
+server_ms      1000   2140.522   2158.081   2210.569   2347.821
+total_ms       1000   2162.909   2252.450   2270.630   2448.402
+theta_ms       1000    132.184    151.733    155.151    195.928
+sends 1000  failures 0  retried 0  links direct

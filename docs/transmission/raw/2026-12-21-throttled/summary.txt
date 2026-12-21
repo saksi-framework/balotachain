@@ -1,0 +1,9 @@
+run 2026-12-21-throttled session 2026-12-21-throttled -> http://ban-1:8444
+column            n     median        p95        p99      worst
+transmit_ms    1000    584.032    811.762   2184.128   8395.594
+verify_ms      1000    125.201    134.541    142.332    193.554
+commit_ms      1000   2014.055   2017.165   2079.102   2110.427
+server_ms      1000   2139.801   2151.791   2205.330   2245.177
+total_ms       1000   3311.708   3762.736   6505.782  18944.954
+theta_ms       1000    459.000    615.136   2033.349   8287.508
+sends 1000  failures 0  retried 0  links direct

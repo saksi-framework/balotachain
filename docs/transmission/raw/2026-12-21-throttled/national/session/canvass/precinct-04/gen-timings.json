@@ -1,0 +1,8 @@
+{
+  "credential_cpu_ms": 136,
+  "encrypt_cpu_ms": 205,
+  "cds_prove_cpu_ms": 605,
+  "wall_ms": 155,
+  "chunks": 1,
+  "chunk_voters": 100
+}

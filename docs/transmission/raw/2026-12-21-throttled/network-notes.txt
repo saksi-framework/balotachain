@@ -1,0 +1,1 @@
+Smart LTE hotspot + Apple Network Link Conditioner on the MacBook. profile=3G running=True settings={'DNSDelayValue': 0, 'DownlinkBandwidth': 780, 'DownlinkBandwidthUnit': 0, 'DownlinkDelay': 100.0, 'DownlinkPacketLossRatio': 0.0, 'ExcludeLoopback': 1, 'Preset': True, 'UplinkBandwidth': 330.0, 'UplinkBandwidthUnit': 0, 'UplinkDelay': 100.0, 'UplinkPacketLossRatio': 0.0}
